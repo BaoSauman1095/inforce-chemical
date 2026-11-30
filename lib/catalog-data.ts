@@ -1858,7 +1858,7 @@ const CATALOG_SOURCE: Catalog = {
           slug: "prom-bt",
           name: "Пром БТ",
           brand: "Ocean Invest",
-          packs: [{ label: "10 л", price: 273 }, { label: "20 л", price: 273 }],
+          packs: [{ label: "10 л", price: 273 }, { label: "20 л" }],
           unit: "л",
           tagline: "Ґрунтовий гербіцид для соняшнику",
           description:
