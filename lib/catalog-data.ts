@@ -1468,7 +1468,7 @@ const CATALOG_SOURCE: Catalog = {
           slug: "biflai",
           name: "Біфлай",
           brand: "Sumi Agro",
-          packs: [{ label: "1 л", price: 1023, currency: "USD", indicativePrice: 18.77 }, { label: "5 л", price: 1019 }],
+          packs: [{ label: "1 л", price: 1024, currency: "USD", indicativePrice: 18.77 }, { label: "5 л", price: 1019 }],
           unit: "л",
           tagline: "Приваблювач комах-запилювачів для максимального запилення польових культур",
           description:
@@ -1606,7 +1606,7 @@ const CATALOG_SOURCE: Catalog = {
           slug: "inochi",
           name: "Іночі",
           brand: "Sumi Agro",
-          packs: [{ label: "2 л", price: 1486, currency: "USD", indicativePrice: 27.26 }],
+          packs: [{ label: "2 л", price: 1487, currency: "USD", indicativePrice: 27.26 }],
           unit: "л",
           tagline: "Біологічний еліситор для активації природного імунітету рослин",
           description:
@@ -2146,7 +2146,7 @@ const CATALOG_SOURCE: Catalog = {
           slug: "zlakodyn",
           name: "Злакодин",
           brand: "Himagro M",
-          packs: [{ label: "0,133 кг", price: 16596, currency: "USD", indicativePrice: 304.35 }, { label: "0,2 кг", price: 16003, currency: "USD", indicativePrice: 293.48 }],
+          packs: [{ label: "0,133 кг", price: 16597, currency: "USD", indicativePrice: 304.35 }, { label: "0,2 кг", price: 16004, currency: "USD", indicativePrice: 293.48 }],
           unit: "кг",
           tagline: "Гербіцид проти пирію, стоколосу та падалиці ячменю в озимій пшениці",
           description:
@@ -4598,7 +4598,7 @@ const CATALOG_SOURCE: Catalog = {
           slug: "tiaben-t",
           name: "Тіабен Т",
           brand: "Himagro M",
-          packs: [{ label: "1 л", price: 1412, currency: "USD", indicativePrice: 25.9 }, { label: "5 л", price: 1396, currency: "USD", indicativePrice: 25.61 }],
+          packs: [{ label: "1 л", price: 1412, currency: "USD", indicativePrice: 25.9 }, { label: "5 л", price: 1397, currency: "USD", indicativePrice: 25.61 }],
           unit: "л",
           tagline: "Комбінований фунгіцидний протруйник з мікроелементами для стимуляції коренеутворення",
           description:
@@ -4795,7 +4795,7 @@ const CATALOG_SOURCE: Catalog = {
           slug: "hoshi",
           name: "Хоші",
           brand: "Sumi Agro",
-          packs: [{ label: "5 л", price: 1306, currency: "USD", indicativePrice: 23.96 }],
+          packs: [{ label: "5 л", price: 1307, currency: "USD", indicativePrice: 23.96 }],
           unit: "л",
           tagline: "Регулятор росту з фунгіцидним ефектом проти вилягання зернових і ріпаку",
           description:
