@@ -2146,7 +2146,7 @@ const CATALOG_SOURCE: Catalog = {
           slug: "zlakodyn",
           name: "Злакодин",
           brand: "Himagro M",
-          packs: [{ label: "0,133 кг", price: 16665, currency: "USD", indicativePrice: 304.35 }, { label: "0,2 кг", price: 16070, currency: "USD", indicativePrice: 293.48 }],
+          packs: [{ label: "0,133 кг", price: 16672, currency: "USD", indicativePrice: 304.35 }, { label: "0,2 кг", price: 16077, currency: "USD", indicativePrice: 293.48 }],
           unit: "кг",
           tagline: "Гербіцид проти пирію, стоколосу та падалиці ячменю в озимій пшениці",
           description:
@@ -2984,7 +2984,7 @@ const CATALOG_SOURCE: Catalog = {
           slug: "naruto",
           name: "Наруто",
           brand: "Sumi Agro",
-          packs: [{ label: "10 л", price: 925, currency: "USD", indicativePrice: 16.9 }],
+          packs: [{ label: "10 л", price: 926, currency: "USD", indicativePrice: 16.9 }],
           unit: "л",
           tagline: "Ґрунтовий гербіцид для контролю дводольних бур'янів у соняшнику",
           description:
@@ -3010,7 +3010,7 @@ const CATALOG_SOURCE: Catalog = {
           slug: "autbag",
           name: "Аутбаг",
           brand: "Himagro M",
-          packs: [{ label: "0,5 л", price: 5252, currency: "USD", indicativePrice: 95.91 }],
+          packs: [{ label: "0,5 л", price: 5254, currency: "USD", indicativePrice: 95.91 }],
           unit: "л",
           tagline: "Контактний гербіцид для контролю дводольних бур'янів у зернових, соняшнику та ріпаку",
           description:
@@ -3036,7 +3036,7 @@ const CATALOG_SOURCE: Catalog = {
           slug: "klok",
           name: "Клок",
           brand: "Himagro M",
-          packs: [{ label: "20 л", price: 309, currency: "USD", indicativePrice: 5.65 }],
+          packs: [{ label: "20 л", price: 310, currency: "USD", indicativePrice: 5.65 }],
           unit: "л",
           tagline: "Ґрунтовий гербіцид проти злакових і дрібнонасіннєвих дводольних бур'янів",
           description:
@@ -3364,7 +3364,7 @@ const CATALOG_SOURCE: Catalog = {
           slug: "meteor-himagro",
           name: "Метеор",
           brand: "Himagro M",
-          packs: [{ label: "1 кг", price: 661, currency: "USD", indicativePrice: 12.08 }, { label: "10 кг", price: 651, currency: "USD", indicativePrice: 11.88 }],
+          packs: [{ label: "1 кг", price: 662, currency: "USD", indicativePrice: 12.08 }, { label: "10 кг", price: 651, currency: "USD", indicativePrice: 11.88 }],
           unit: "кг",
           tagline: "Мідний контактний фунгіцид проти мілдью та плямистостей",
           description:
@@ -3940,7 +3940,7 @@ const CATALOG_SOURCE: Catalog = {
           slug: "ultima-250",
           name: "Ультіма 250",
           brand: "Sumi Agro",
-          packs: [{ label: "5 л", price: 1328, currency: "USD", indicativePrice: 24.26 }],
+          packs: [{ label: "5 л", price: 1329, currency: "USD", indicativePrice: 24.26 }],
           unit: "л",
           tagline: "Системний фунгіцид на основі протіоконазолу для колосу, ріпаку й сої",
           description:
@@ -4598,7 +4598,7 @@ const CATALOG_SOURCE: Catalog = {
           slug: "tiaben-t",
           name: "Тіабен Т",
           brand: "Himagro M",
-          packs: [{ label: "1 л", price: 1418, currency: "USD", indicativePrice: 25.9 }, { label: "5 л", price: 1402, currency: "USD", indicativePrice: 25.61 }],
+          packs: [{ label: "1 л", price: 1419, currency: "USD", indicativePrice: 25.9 }, { label: "5 л", price: 1403, currency: "USD", indicativePrice: 25.61 }],
           unit: "л",
           tagline: "Комбінований фунгіцидний протруйник з мікроелементами для стимуляції коренеутворення",
           description:
@@ -4795,7 +4795,7 @@ const CATALOG_SOURCE: Catalog = {
           slug: "hoshi",
           name: "Хоші",
           brand: "Sumi Agro",
-          packs: [{ label: "5 л", price: 1312, currency: "USD", indicativePrice: 23.96 }],
+          packs: [{ label: "5 л", price: 1313, currency: "USD", indicativePrice: 23.96 }],
           unit: "л",
           tagline: "Регулятор росту з фунгіцидним ефектом проти вилягання зернових і ріпаку",
           description:
